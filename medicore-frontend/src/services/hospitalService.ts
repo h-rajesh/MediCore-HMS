@@ -8,7 +8,7 @@ import type {
   HospitalDashboard,
 } from '../types/hospital'
 
-const API_BASE_URL = '/api'
+const API_BASE_URL = `${import.meta.env.VITE_API_BASE_URL}/api`
 
 async function apiRequest<T>(
   endpoint: string,

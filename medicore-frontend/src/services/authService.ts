@@ -6,7 +6,7 @@ import type {
   RegisterResponse,
 } from '../types/auth'
 
-const API_BASE_URL = '/api/auth'
+const API_BASE_URL = `${import.meta.env.VITE_API_BASE_URL}/api/auth`
 const TOKEN_KEY = 'medicore_access_token'
 const USER_KEY = 'medicore_user'
 
